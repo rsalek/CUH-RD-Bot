@@ -1,0 +1,745 @@
+[
+  {
+    "title": "For our researchers",
+    "section": "Parent resource hub",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/",
+    "tags": ["hub", "resources", "researchers", "cambridge", "brc"],
+    "text": "The Cambridge BRC For our researchers page is the parent hub for support available to researchers at Cambridge University Hospitals and partner organisations. It routes users to setting up a research project, funding and finance, patient and public involvement and engagement, training and development opportunities, acknowledging NIHR Cambridge BRC support, publishing research, publications, and nursing and AHP research.",
+    "links": [
+      {
+        "label": "Setting up a research project",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/"
+      },
+      {
+        "label": "Funding and finance",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/"
+      },
+      {
+        "label": "PPIE in your research",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/"
+      },
+      {
+        "label": "Training opportunities",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/"
+      },
+      {
+        "label": "Acknowledging the NIHR Cambridge BRC",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/"
+      },
+      {
+        "label": "Publishing your research",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/publishing-your-research/"
+      },
+      {
+        "label": "Cambridge BRC publications",
+        "url": "https://cambridgebrc.nihr.ac.uk/our-research/publications/"
+      }
+    ]
+  },
+  {
+    "title": "Setting up a research project",
+    "section": "Research project registration",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/",
+    "tags": ["registration", "setup", "rd", "approvals"],
+    "text": "Research involving patients, staff, records, facilities, or services at Cambridge University Hospitals should be registered with the Research and Development team. Researchers are directed to contact CUH R&D so that the team can advise on study setup, local capacity and capability, and the correct governance route.",
+    "links": [
+      {
+        "label": "Email CUH R&D",
+        "url": "mailto:CUH.research@nhs.net"
+      },
+      {
+        "label": "CUH R&D contact page",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/"
+      }
+    ]
+  },
+  {
+    "title": "Setting up a research project",
+    "section": "Setup route map",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/",
+    "tags": ["setup", "route", "map", "subsections"],
+    "text": "The setup-project area groups the practical steps for opening research at CUH. Its main subsections cover governance and approvals, HR and research passports, patient and public involvement and engagement, acknowledging NIHR Cambridge BRC support, and useful links for study teams.",
+    "links": [
+      {
+        "label": "Governance and approvals",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/"
+      },
+      {
+        "label": "Useful links",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/useful-links/"
+      },
+      {
+        "label": "HR and research passports",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/hr-and-research-passports/"
+      },
+      {
+        "label": "PPIE in your research",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/"
+      },
+      {
+        "label": "Acknowledging support",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "Before you begin",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["governance", "approvals", "before", "ethics", "sponsor"],
+    "text": "Before starting a research project, study teams should confirm the type of project, sponsor arrangements, ethics and HRA requirements, local NHS permissions, and any extra approvals required for medicines, devices, radiation, data, tissue, or other regulated activity. CUH R&D can help direct the team to the right setup route.",
+    "links": [
+      {
+        "label": "HRA approvals and amendments",
+        "url": "https://www.hra.nhs.uk/approvals-amendments/"
+      },
+      {
+        "label": "Integrated Research Application System",
+        "url": "https://www.myresearchproject.org.uk/"
+      },
+      {
+        "label": "Research Ethics Committee directory",
+        "url": "https://www.hra.nhs.uk/about-us/committees-and-services/res-and-recs/research-ethics-committees/"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "Sponsorship, insurance and agreements",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["sponsor", "insurance", "agreements", "contracts"],
+    "text": "Study teams should identify the research sponsor and check whether insurance, contracts, data sharing, material transfer, collaboration agreements, or site agreements are needed. These arrangements should be clarified early because they can affect whether a project can open locally.",
+    "links": [
+      {
+        "label": "HRA model agreements",
+        "url": "https://www.hra.nhs.uk/planning-and-improving-research/best-practice/information-governance/model-agreements/"
+      },
+      {
+        "label": "Cambridge Enterprise",
+        "url": "https://www.enterprise.cam.ac.uk/"
+      },
+      {
+        "label": "University of Cambridge research operations",
+        "url": "https://www.research-operations.admin.cam.ac.uk/"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "Protocols, peer review and ethics",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["protocol", "peer", "review", "ethics", "rec"],
+    "text": "A study protocol should be proportionate, clear, and suitable for review. Many projects require peer review and ethics review before they can proceed. NHS research involving patients, their data, tissue, staff, or facilities may require Research Ethics Committee review and HRA assessment.",
+    "links": [
+      {
+        "label": "HRA protocol guidance",
+        "url": "https://www.hra.nhs.uk/planning-and-improving-research/research-planning/protocol/"
+      },
+      {
+        "label": "HRA decision tools",
+        "url": "https://www.hra-decisiontools.org.uk/"
+      },
+      {
+        "label": "Research Ethics Service",
+        "url": "https://www.hra.nhs.uk/about-us/committees-and-services/res-and-recs/"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "NHS permission and HRA approval",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["hra", "nhs", "permission", "capacity", "capability"],
+    "text": "NHS research usually needs Health Research Authority approval and local confirmation that the site has capacity and capability. Study teams should not assume that national approval alone is enough to begin local activity at CUH; local confirmation is part of the setup process.",
+    "links": [
+      {
+        "label": "HRA approval",
+        "url": "https://www.hra.nhs.uk/approvals-amendments/what-approvals-do-i-need/hra-approval/"
+      },
+      {
+        "label": "NHS site setup",
+        "url": "https://www.hra.nhs.uk/planning-and-improving-research/best-practice/study-setup/"
+      },
+      {
+        "label": "Contact CUH R&D",
+        "url": "mailto:CUH.research@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "Regulated study approvals",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["ctimp", "device", "mhra", "radiation", "data", "tissue"],
+    "text": "Some studies require additional specialist approvals, such as MHRA authorisation for clinical trials of investigational medicinal products, device regulations, radiation review, human tissue governance, pharmacy review, pathology review, information governance, or data protection assessment. The correct route depends on the project design.",
+    "links": [
+      {
+        "label": "MHRA clinical trials",
+        "url": "https://www.gov.uk/guidance/clinical-trials-for-medicines-apply-for-authorisation-in-the-uk"
+      },
+      {
+        "label": "Health Research Authority specialist approvals",
+        "url": "https://www.hra.nhs.uk/approvals-amendments/what-approvals-do-i-need/"
+      },
+      {
+        "label": "Human Tissue Authority",
+        "url": "https://www.hta.gov.uk/"
+      }
+    ]
+  },
+  {
+    "title": "Governance and approvals",
+    "section": "Commercial and non-academic studies",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/",
+    "tags": ["commercial", "industry", "costing", "finance", "contract"],
+    "text": "Commercial studies, industry collaborations, and non-academic sponsorship may need early costing, contract, finance, and feasibility review. Study teams should clarify whether the project is commercial or non-commercial and whether CUH is acting as sponsor, site, or collaborator.",
+    "links": [
+      {
+        "label": "NIHR research support service",
+        "url": "https://www.nihr.ac.uk/explore-nihr/support/research-support-service.htm"
+      },
+      {
+        "label": "NIHR industry support",
+        "url": "https://www.nihr.ac.uk/partners-and-industry/industry"
+      },
+      {
+        "label": "CUH R&D",
+        "url": "mailto:CUH.research@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Useful links",
+    "section": "Study setup tools and systems",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/before-you-begin/useful-links/",
+    "tags": ["useful", "links", "systems", "documents", "templates"],
+    "text": "The useful-links area gathers external and local resources that support study setup, approvals, registration, templates, systems, and research delivery. It is a navigation page rather than a single SOP, so it is best used to find the right system or document quickly.",
+    "links": [
+      {
+        "label": "HRA planning and improving research",
+        "url": "https://www.hra.nhs.uk/planning-and-improving-research/"
+      },
+      {
+        "label": "Integrated Research Application System",
+        "url": "https://www.myresearchproject.org.uk/"
+      },
+      {
+        "label": "ClinicalTrials.gov",
+        "url": "https://clinicaltrials.gov/"
+      },
+      {
+        "label": "ISRCTN registry",
+        "url": "https://www.isrctn.com/"
+      },
+      {
+        "label": "NIHR portfolio",
+        "url": "https://www.nihr.ac.uk/researchers/i-need-help-to-deliver-my-research/portfolio"
+      }
+    ]
+  },
+  {
+    "title": "HR and research passports",
+    "section": "HR checks and research passports",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/hr-and-research-passports/",
+    "tags": ["hr", "passport", "access", "staff", "checks"],
+    "text": "Researchers who need access to CUH facilities, patients, staff, records, or systems may need HR checks, letters of access, honorary contracts, or research passport arrangements. Requirements depend on the person's employer, activities, and level of access.",
+    "links": [
+      {
+        "label": "Research passports and letters of access guidance",
+        "url": "https://www.nihr.ac.uk/documents/research-passports-and-letters-of-access-for-researchers/27341"
+      },
+      {
+        "label": "CUH R&D contact",
+        "url": "mailto:CUH.research@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Funding and finance",
+    "section": "R&D finance and costing",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/",
+    "tags": ["funding", "finance", "costing", "grants"],
+    "text": "The funding and finance page signposts researchers to funding opportunities and explains that the Cambridge University Hospitals Research and Development finance team can help with general costing enquiries. Study teams should contact the finance team early when planning applications or site costs.",
+    "links": [
+      {
+        "label": "CUH R&D finance email",
+        "url": "mailto:cuh.researchfinances@nhs.net"
+      },
+      {
+        "label": "Funding and finance page",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/"
+      }
+    ]
+  },
+  {
+    "title": "Funding and finance",
+    "section": "NIHR and BRC funding",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/",
+    "tags": ["nihr", "brc", "funding", "fellowship", "grant"],
+    "text": "The funding page links to NIHR funding programmes, Cambridge BRC resources and internal opportunities. It highlights pathways such as fellowships, early career development, project funding, and thematic opportunities relevant to clinical and translational research.",
+    "links": [
+      {
+        "label": "NIHR funding and awards",
+        "url": "https://www.nihr.ac.uk/researchers/funding-opportunities"
+      },
+      {
+        "label": "NIHR fellowships",
+        "url": "https://www.nihr.ac.uk/explore-nihr/academy-programmes/fellowship-programme.htm"
+      },
+      {
+        "label": "Cambridge BRC fellowships",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/fellowships/"
+      },
+      {
+        "label": "NIHR Cambridge BRC",
+        "url": "https://cambridgebrc.nihr.ac.uk/"
+      }
+    ]
+  },
+  {
+    "title": "Funding and finance",
+    "section": "Commercialising ideas",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/",
+    "tags": ["commercialisation", "innovation", "intellectual", "property", "enterprise"],
+    "text": "Researchers with an idea that may have commercial or intellectual-property potential are signposted to innovation and commercialisation support. This helps researchers consider protectable ideas, translational potential, partnerships, and routes to development before public disclosure.",
+    "links": [
+      {
+        "label": "Cambridge Enterprise",
+        "url": "https://www.enterprise.cam.ac.uk/"
+      },
+      {
+        "label": "Cambridge University Health Partners",
+        "url": "https://cuhp.org.uk/"
+      },
+      {
+        "label": "NIHR invention for innovation",
+        "url": "https://www.nihr.ac.uk/explore-nihr/funding-programmes/invention-for-innovation.htm"
+      }
+    ]
+  },
+  {
+    "title": "Funding and finance",
+    "section": "External funding directories",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/funding-and-finance/",
+    "tags": ["funders", "grants", "charity", "government", "external"],
+    "text": "The Cambridge funding page collects links to external funders and grant directories used by researchers. These include NIHR, UK government funding search, UKRI, Horizon Europe, medical charities, health education funding, and specialist calls from organisations such as Action Medical Research, Cancer Research UK, the Dunhill Medical Trust, and the EME programme.",
+    "links": [
+      {
+        "label": "UKRI funding finder",
+        "url": "https://www.ukri.org/opportunity/"
+      },
+      {
+        "label": "UK government funding finder",
+        "url": "https://www.find-government-grants.service.gov.uk/"
+      },
+      {
+        "label": "Horizon Europe",
+        "url": "https://www.gov.uk/business-finance-support/horizon-europe-funding"
+      },
+      {
+        "label": "Action Medical Research",
+        "url": "https://action.org.uk/research/apply-research-funding"
+      },
+      {
+        "label": "Cancer Research UK funding",
+        "url": "https://www.cancerresearchuk.org/funding-for-researchers"
+      },
+      {
+        "label": "Dunhill Medical Trust",
+        "url": "https://dunhillmedical.org.uk/apply-for-funding/"
+      },
+      {
+        "label": "Efficacy and Mechanism Evaluation programme",
+        "url": "https://www.nihr.ac.uk/explore-nihr/funding-programmes/efficacy-and-mechanism-evaluation.htm"
+      }
+    ]
+  },
+  {
+    "title": "PPIE in your research",
+    "section": "Patient and public involvement overview",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/",
+    "tags": ["ppie", "patient", "public", "involvement", "engagement"],
+    "text": "Patient and public involvement and engagement should be considered throughout research planning, delivery, dissemination, and impact. The Cambridge BRC PPIE page provides resources, training, a public panel, patient groups, strategy, events, frequently asked questions, and contact routes.",
+    "links": [
+      {
+        "label": "PPIE homepage",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/"
+      },
+      {
+        "label": "NIHR public involvement",
+        "url": "https://www.nihr.ac.uk/patients-carers-and-the-public/i-want-to-help-with-research/"
+      },
+      {
+        "label": "PPIE email",
+        "url": "mailto:cuh.ppi@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "PPIE in your research",
+    "section": "PPI resources for researchers",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/",
+    "tags": ["ppie", "resources", "researchers", "guidance", "templates"],
+    "text": "The PPIE page links researchers to guidance and resources for involving public contributors in research. These resources can support project design, grant development, lay summaries, review of study documents, dissemination plans, and meaningful involvement across the study lifecycle.",
+    "links": [
+      {
+        "label": "PPI resources for researchers",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/ppi-resources/"
+      },
+      {
+        "label": "PPIE training",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/ppie-training/"
+      },
+      {
+        "label": "NIHR Learning for Involvement",
+        "url": "https://www.learningforinvolvement.org.uk/"
+      }
+    ]
+  },
+  {
+    "title": "PPIE in your research",
+    "section": "PPI panel and patient groups",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/",
+    "tags": ["panel", "patient", "groups", "contributors", "lay"],
+    "text": "Cambridge BRC signposts routes to involve public contributors, including a PPI panel, patient groups, and routes for people who want to keep in touch with research opportunities. Researchers should plan involvement early and budget for it where appropriate.",
+    "links": [
+      {
+        "label": "PPI panel",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/ppi-panel/"
+      },
+      {
+        "label": "Patient groups",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/patient-groups/"
+      },
+      {
+        "label": "Keep in touch with research",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/keep-in-touch/"
+      }
+    ]
+  },
+  {
+    "title": "PPIE in your research",
+    "section": "PPI strategy, costs and events",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/ppie-in-your-research/",
+    "tags": ["strategy", "costs", "events", "payment", "ppie"],
+    "text": "PPIE planning should include the purpose of involvement, how contributors will be supported, reasonable payment or expenses, and how input will shape the research. Cambridge BRC links to strategy material, events, and frequently asked questions that help researchers plan this well.",
+    "links": [
+      {
+        "label": "PPI events",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/events/"
+      },
+      {
+        "label": "PPI FAQs",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/faqs/"
+      },
+      {
+        "label": "NIHR payment guidance for public contributors",
+        "url": "https://www.nihr.ac.uk/documents/payment-guidance-for-researchers-and-professionals/27392"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Training hub overview",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["training", "development", "career", "hub"],
+    "text": "The training opportunities page signposts research training and development options across career stages. It includes pre-doctoral, doctoral, post-doctoral, mentoring, clinical research training, commercial research, equality diversity and inclusion, Epic research, EDGE, GCP, and additional skills resources.",
+    "links": [
+      {
+        "label": "Training opportunities",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/"
+      },
+      {
+        "label": "Contact training team",
+        "url": "mailto:CUH.research@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Pre-doctoral and early career training",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["predoctoral", "early", "career", "internship", "fellowship"],
+    "text": "Researchers at an early stage can use the training hub to identify pre-doctoral and development opportunities, including routes into research, internships, fellowships, and preparatory support for doctoral applications or clinical academic careers.",
+    "links": [
+      {
+        "label": "NIHR Academy",
+        "url": "https://www.nihr.ac.uk/explore-nihr/academy.htm"
+      },
+      {
+        "label": "Cambridge BRC training",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Doctoral and post-doctoral development",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["doctoral", "postdoctoral", "career", "mentoring", "fellowship"],
+    "text": "Doctoral and post-doctoral researchers can use the training page to find development opportunities, fellowship routes, mentoring, grant-development support, and broader research skills resources relevant to clinical and translational research.",
+    "links": [
+      {
+        "label": "Post-doctoral training and development",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/"
+      },
+      {
+        "label": "NIHR fellowships",
+        "url": "https://www.nihr.ac.uk/explore-nihr/academy-programmes/fellowship-programme.htm"
+      },
+      {
+        "label": "Academy of Medical Sciences mentoring",
+        "url": "https://acmedsci.ac.uk/grants-and-schemes/mentoring-and-other-schemes/mentoring"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Nursing, midwifery and allied health professional research",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["nursing", "midwifery", "ahp", "nmap", "clinical", "academic"],
+    "text": "The researcher hub includes nursing and allied health professional research support. This is relevant for nurses, midwives, allied health professionals, pharmacists, healthcare scientists, and other staff seeking research skills, clinical academic pathways, or local development opportunities.",
+    "links": [
+      {
+        "label": "NMAP research",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/nmap-research/"
+      },
+      {
+        "label": "NIHR nursing and midwifery",
+        "url": "https://www.nihr.ac.uk/health-and-care-professionals/your-path-in-research/nurses-and-midwives"
+      },
+      {
+        "label": "NIHR allied health professionals",
+        "url": "https://www.nihr.ac.uk/health-and-care-professionals/your-path-in-research/allied-health-professionals"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Good Clinical Practice training",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["gcp", "training", "good", "clinical", "practice"],
+    "text": "Good Clinical Practice training is signposted as part of the training hub. Study teams should check whether GCP is required for their role and study type, and keep evidence of training where it is part of delegation, sponsor, or site requirements.",
+    "links": [
+      {
+        "label": "NIHR Learn",
+        "url": "https://learn.nihr.ac.uk/"
+      },
+      {
+        "label": "GCP training resources",
+        "url": "https://www.nihr.ac.uk/health-and-care-professionals/learning-and-support/good-clinical-practice.htm"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "EDGE and research delivery systems",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["edge", "system", "portfolio", "delivery", "training"],
+    "text": "EDGE is signposted as a research management and delivery system used by study teams. Researchers may need training or access depending on their role, local study setup, and reporting responsibilities.",
+    "links": [
+      {
+        "label": "EDGE Learning",
+        "url": "https://edgelearning.co.uk/"
+      },
+      {
+        "label": "EDGE system",
+        "url": "https://www.edge.nhs.uk/"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Epic and research access",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["epic", "records", "access", "training", "systems"],
+    "text": "Epic research training and access may be relevant for staff who need to use electronic patient records or research workflows. Researchers should only access systems when their role, approvals, and permissions support that access.",
+    "links": [
+      {
+        "label": "CUH Epic patient record information",
+        "url": "https://www.cuh.nhs.uk/patient-information/epic-electronic-patient-record/"
+      },
+      {
+        "label": "CUH R&D contact",
+        "url": "mailto:CUH.research@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Training opportunities",
+    "section": "Equality, diversity and inclusion training",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/training-opportunities/",
+    "tags": ["edi", "inclusion", "equality", "diversity", "training"],
+    "text": "The training hub includes equality, diversity and inclusion as part of research development. Inclusive research design, recruitment, communication, and involvement are important when planning studies and engaging communities.",
+    "links": [
+      {
+        "label": "NIHR INCLUDE guidance",
+        "url": "https://www.nihr.ac.uk/documents/include-project-guidance-and-resources/27336"
+      },
+      {
+        "label": "NIHR equality diversity and inclusion",
+        "url": "https://www.nihr.ac.uk/about-us/equality-diversity-and-inclusion"
+      }
+    ]
+  },
+  {
+    "title": "Acknowledging the NIHR Cambridge BRC",
+    "section": "Acknowledgement requirements",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/",
+    "tags": ["acknowledgement", "brc", "nihr", "publication", "support"],
+    "text": "Researchers whose work has been supported by the NIHR Cambridge Biomedical Research Centre should acknowledge that support in papers, posters, presentations, press releases, reports, and other outputs. The acknowledgement page provides wording and routes for publications and communications.",
+    "links": [
+      {
+        "label": "Acknowledging the NIHR Cambridge BRC",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/"
+      },
+      {
+        "label": "Email Cambridge BRC communications",
+        "url": "mailto:CUH.cambridgebrc@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Acknowledging the NIHR Cambridge BRC",
+    "section": "Papers, abstracts and presentations",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/",
+    "tags": ["papers", "abstracts", "presentations", "acknowledge", "publication"],
+    "text": "Where NIHR Cambridge BRC support contributed to research, outputs should include the appropriate acknowledgement and disclaimer wording. This applies to journal papers, abstracts, conference presentations, posters, reports, and other research outputs.",
+    "links": [
+      {
+        "label": "NIHR acknowledgement guidance",
+        "url": "https://www.nihr.ac.uk/documents/acknowledgement-guidance/12238"
+      },
+      {
+        "label": "Cambridge BRC publications",
+        "url": "https://cambridgebrc.nihr.ac.uk/our-research/publications/"
+      }
+    ]
+  },
+  {
+    "title": "Acknowledging the NIHR Cambridge BRC",
+    "section": "Press releases, branding and consent",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/",
+    "tags": ["press", "communications", "branding", "logo", "consent"],
+    "text": "For press releases, stories, media activity, logos, images, and public communications connected to BRC-supported research, researchers should follow communications guidance and check acknowledgement, branding, and consent requirements before release.",
+    "links": [
+      {
+        "label": "NIHR visual identity guidelines",
+        "url": "https://www.nihr.ac.uk/about-us/our-contribution-to-research/nihr-identity-guidelines"
+      },
+      {
+        "label": "Cambridge BRC news",
+        "url": "https://cambridgebrc.nihr.ac.uk/news/"
+      },
+      {
+        "label": "Cambridge BRC communications email",
+        "url": "mailto:CUH.cambridgebrc@nhs.net"
+      }
+    ]
+  },
+  {
+    "title": "Publishing your research",
+    "section": "Publishing and intellectual property",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/publishing-your-research/",
+    "tags": ["publishing", "publication", "ip", "intellectual", "property"],
+    "text": "Before publishing findings, researchers should consider intellectual property, sponsor requirements, funder acknowledgement, open access, patient confidentiality, communications plans, and whether results should be shared with participants or public audiences.",
+    "links": [
+      {
+        "label": "Publishing your research",
+        "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/publishing-your-research/"
+      },
+      {
+        "label": "Cambridge Enterprise intellectual property",
+        "url": "https://www.enterprise.cam.ac.uk/for-university-staff-and-students/protecting-your-ideas/"
+      }
+    ]
+  },
+  {
+    "title": "Publishing your research",
+    "section": "Open access and research outputs",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/publishing-your-research/",
+    "tags": ["open", "access", "outputs", "publication", "repository"],
+    "text": "Publishing plans should account for open access, funder policies, research repositories, publication records, and the need to report outputs accurately. BRC-supported research should also be linked back to relevant Cambridge BRC and NIHR support where applicable.",
+    "links": [
+      {
+        "label": "University of Cambridge open access",
+        "url": "https://www.openaccess.cam.ac.uk/"
+      },
+      {
+        "label": "NIHR open access policy",
+        "url": "https://www.nihr.ac.uk/documents/nihr-open-access-publications-policy/28999"
+      },
+      {
+        "label": "Europe PMC",
+        "url": "https://europepmc.org/"
+      }
+    ]
+  },
+  {
+    "title": "Publishing your research",
+    "section": "Sharing findings and impact",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/publishing-your-research/",
+    "tags": ["impact", "findings", "communications", "media", "public"],
+    "text": "Researchers should plan how to share findings with relevant audiences, including participants, patient groups, clinical teams, funders, media, and public audiences. Communications planning helps make research accessible while protecting confidentiality and respecting approvals.",
+    "links": [
+      {
+        "label": "Cambridge BRC news and impact",
+        "url": "https://cambridgebrc.nihr.ac.uk/news/"
+      },
+      {
+        "label": "NIHR make it clear campaign",
+        "url": "https://www.nihr.ac.uk/patients-carers-and-the-public/i-want-to-help-with-research/make-it-clear.htm"
+      },
+      {
+        "label": "PPIE resources",
+        "url": "https://cambridgebrc.nihr.ac.uk/patient-public-involvement/ppi-resources/"
+      }
+    ]
+  },
+  {
+    "title": "Accessible documents",
+    "section": "Accessible communication and templates",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/acknowledging-the-nihr-cambridge-brc/",
+    "tags": ["accessible", "documents", "templates", "communication", "plain", "english"],
+    "text": "The researcher resources include guidance around accessible documents and communication. Study documents, public summaries, participant-facing information, and dissemination materials should be clear, accessible, and appropriate for their audience.",
+    "links": [
+      {
+        "label": "UK government accessibility guidance",
+        "url": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+      },
+      {
+        "label": "NIHR make it clear",
+        "url": "https://www.nihr.ac.uk/patients-carers-and-the-public/i-want-to-help-with-research/make-it-clear.htm"
+      }
+    ]
+  },
+  {
+    "title": "Contacts",
+    "section": "CUH R&D and Cambridge BRC contacts",
+    "url": "https://cambridgebrc.nihr.ac.uk/training-professional-development/for-our-researchers/setting-up-a-research-project/",
+    "tags": ["contact", "email", "phone", "support", "rd", "brc"],
+    "text": "For study-specific advice, researchers should contact Cambridge University Hospitals Research and Development. For BRC communications or acknowledgement questions, researchers can contact the Cambridge BRC communications route. For R&D finance costing enquiries, the CUH R&D finance team is signposted from the funding page.",
+    "links": [
+      {
+        "label": "CUH R&D email",
+        "url": "mailto:CUH.research@nhs.net"
+      },
+      {
+        "label": "CUH R&D phone",
+        "url": "tel:+441223348490"
+      },
+      {
+        "label": "R&D finance email",
+        "url": "mailto:cuh.researchfinances@nhs.net"
+      },
+      {
+        "label": "BRC communications email",
+        "url": "mailto:CUH.cambridgebrc@nhs.net"
+      },
+      {
+        "label": "PPIE email",
+        "url": "mailto:cuh.ppi@nhs.net"
+      }
+    ]
+  }
+]
